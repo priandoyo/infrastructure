@@ -12,7 +12,7 @@ st.set_page_config(
 st.title("Hello Infra")
 st.subheader("Hello World + Infrastructure Monitor")
 
-st.success("Hello World! Application is running.")
+st.success("Hello World! Application is running the code is from here https://github.com/priandoyo/infrastructure")
 
 st.header("Infrastructure Information")
 
